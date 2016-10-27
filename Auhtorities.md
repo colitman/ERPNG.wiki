@@ -1,4 +1,4 @@
-Authorities pattern:
+# Authorities pattern
 ActionType_SubjectType_Subject
 
 where:
@@ -7,3 +7,6 @@ where:
   * CREATE
   * EDIT
   * DELETE
+
+# Used Authorities
+VIEW_MENU_ADMIN
